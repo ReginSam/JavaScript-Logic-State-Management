@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="todo-panel">
+      <header class="todo-header">
+        <h1>Task Manager</h1>
+        <p>Manage your tasks with full CRUD, filters, and local persistence.</p>
+      </header>
+
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">New task</label>
+        <input id="todo-input" name="todo" type="text" placeholder="Add a new task" required />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <div class="todo-controls">
+        <div class="filter-group" role="tablist" aria-label="Task filters">
+          <button type="button" class="filter-button active" data-filter="all">All</button>
+          <button type="button" class="filter-button" data-filter="active">Active</button>
+          <button type="button" class="filter-button" data-filter="completed">Completed</button>
+        </div>
+        <button id="clear-completed" class="text-button">Clear Completed</button>
+      </div>
+
+      <section class="todo-list-shell">
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
+
+      <footer class="todo-footer">
+        <span id="task-count">0 tasks</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
